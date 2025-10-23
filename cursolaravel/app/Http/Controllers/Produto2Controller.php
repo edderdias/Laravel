@@ -14,6 +14,7 @@ class Produto2Controller extends Controller
     public function index()
     {
         //
+
     }
 
     /**
