@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Produto;
 
 class Produto2Controller extends Controller
 {
@@ -14,7 +15,8 @@ class Produto2Controller extends Controller
     public function index()
     {
         //
-
+        $produtos = Produto::all();
+        return dd($produtos)
     }
 
     /**
